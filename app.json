@@ -1,27 +1,30 @@
 {
   "expo": {
-    "name": "ParkingAssist",
-    "slug": "ParkingAssist",
+    "name": "ParkSmart Melbourne",
+    "slug": "parksmart-melbourne",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "description": "Find nearby Melbourne on-street parking with live availability, legality checks, and ranking by distance versus price.",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#0f766e"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.parksmart.melbourne"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#0f766e"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.parksmart.melbourne"
     },
     "web": {
       "favicon": "./assets/favicon.png"
